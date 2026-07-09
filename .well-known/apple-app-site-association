@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "8DD3D4B2R5.com.caloriaapp.caloria",
+        "paths": ["/grupos/*"]
+      }
+    ]
+  }
+}

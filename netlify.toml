@@ -1,0 +1,22 @@
+[build]
+  # No build command needed for static HTML site
+  publish = "."
+
+[[redirects]]
+  from = "/terms"
+  to = "/terminos-de-uso.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/politica-de-privacidad.html"
+  status = 301
+
+[[redirects]]
+  # SPA fallback — static files (including /.well-known/*) are served first
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build.environment]
+  NODE_VERSION = "18"
