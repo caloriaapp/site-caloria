@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es" data-page="invite">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Served for every /grupos/<code> link, so resolve assets from the site root. -->
+    <base href="/">
+    <title>Te invitaron a un grupo - Calor.IA</title>
+    <meta name="robots" content="noindex">
+    <meta property="og:title" content="Calor.IA">
+    <meta property="og:description" content="Join my group on Calor.IA / Únete a mi grupo en Calor.IA / Entre no meu grupo no Calor.IA">
+    <meta property="og:image" content="https://caloriaapp.com/images/Calor.IA%20Logo.png">
+    <link rel="icon" type="image/png" href="images/Calor.IA Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-bar">
+            <a href="index.html" class="brand">
+                <img src="images/Calor.IA Logo.png" alt="Calor.IA">
+                <span>Calor.IA</span>
+            </a>
+            <div class="header-end">
+                <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+                    <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+                    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-page invite-page">
+        <img class="invite-logo" src="images/Calor.IA Logo.png" alt="">
+        <h1 data-i18n="invite.h1">Te invitaron a un grupo</h1>
+        <p class="invite-lead" data-i18n="invite.lead">Únete para compartir comidas, seguir el progreso juntos y mantener la motivación.</p>
+
+        <div class="invite-code-box" data-invite-has-code hidden>
+            <span class="invite-code-label" data-i18n="invite.codeLabel">Código de invitación</span>
+            <strong class="invite-code" data-invite-code></strong>
+            <button type="button" class="btn-primary" data-invite-copy data-i18n="invite.copy">Copiar código</button>
+            <span class="invite-copied" data-invite-copied role="status" aria-live="polite"></span>
+        </div>
+
+        <p class="invite-missing" data-invite-no-code hidden data-i18n="invite.noCode">Este enlace no tiene un código. Pide a quien te invitó que lo comparta de nuevo.</p>
+
+        <section class="invite-section">
+            <h2 data-i18n="invite.haveApp">¿Ya tienes Calor.IA?</h2>
+            <a class="btn-primary" data-invite-open href="#" data-i18n="invite.open">Abrir en la app</a>
+        </section>
+
+        <section class="invite-section">
+            <h2 data-i18n="invite.newHere">¿Aún no tienes la app?</h2>
+            <ol class="invite-steps">
+                <li data-i18n="invite.step1">Copia el código de arriba.</li>
+                <li data-i18n="invite.step2">Descarga Calor.IA y crea tu cuenta.</li>
+                <li data-i18n="invite.step3">Ve a Grupos › Únete a un grupo y pega el código.</li>
+            </ol>
+            <div class="cta-row invite-stores">
+                <a class="store-badge is-soon" data-store="apple" data-platform="ios" aria-disabled="true">
+                    <img src="images/badges/apple-es.svg" data-badge="apple" alt="Consíguelo en el App Store" data-i18n-attr="alt:store.app">
+                </a>
+                <a class="store-badge is-soon" data-store="play" data-platform="android" aria-disabled="true">
+                    <img src="images/badges/play-es.png" data-badge="play" alt="Consíguelo en Google Play" data-i18n-attr="alt:store.play">
+                </a>
+            </div>
+            <p class="store-soon" data-store-soon data-i18n="store.soon">Próximamente en App Store y Google Play</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div class="footer-links">
+                <a href="politica-de-privacidad.html" data-i18n="footer.privacy">Privacidad</a>
+                <a href="terminos-de-uso.html" data-i18n="footer.terms">Términos</a>
+                <a href="mailto:caloriaapp@proton.me" data-i18n="footer.contact">Contacto</a>
+            </div>
+            <p class="copyright" data-i18n="footer.copy">Propiedad y operado por GGGAM Enterprises LLC 2</p>
+        </div>
+    </footer>
+    <script src="js/i18n.js"></script>
+    <script src="js/invite.js"></script>
+</body>
+</html>

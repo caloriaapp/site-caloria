@@ -775,3 +775,80 @@ h3,
     padding: 6px 6px;
   }
 }
+
+/* Group invite page */
+.invite-page {
+  max-width: 560px;
+  text-align: center;
+}
+
+.invite-logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  margin: 8px auto 12px;
+  display: block;
+}
+
+.invite-lead {
+  color: var(--muted);
+}
+
+.invite-code-box {
+  background: var(--surface-muted);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.invite-code-box[hidden],
+.invite-missing[hidden],
+.store-badge[hidden] {
+  display: none;
+}
+
+.invite-code-label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.invite-code {
+  font-size: 2rem;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  user-select: all;
+}
+
+.invite-code-box .btn-primary {
+  border: none;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.invite-copied {
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.invite-section {
+  margin: 32px 0;
+}
+
+.invite-steps {
+  text-align: left;
+  display: inline-block;
+  line-height: 1.8;
+  margin: 0 0 16px;
+}
+
+.invite-stores {
+  justify-content: center;
+}
+
