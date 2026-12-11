@@ -41,7 +41,7 @@
       "delete.h2request": "Solicitud de Eliminación de Cuenta",
       "delete.p1": "Si deseas eliminar tu cuenta de Calor.IA y todos los datos asociados, puedes hacerlo siguiendo estos pasos:",
       "delete.h3steps": "Pasos para Eliminar tu Cuenta:",
-      "delete.step1": "<strong>Envía un correo electrónico</strong> a <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> con el asunto \"Solicitud de Eliminación de Cuenta\"",
+      "delete.step1": "<strong>Envía un correo electrónico</strong> a <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> con el asunto \"Solicitud de Eliminación de Cuenta\"",
       "delete.step2": "<strong>Incluye la siguiente información</strong> en tu solicitud:",
       "delete.liEmail": "Tu dirección de correo electrónico asociada a la cuenta",
       "delete.liUser": "Tu nombre de usuario (si aplica)",
@@ -100,7 +100,7 @@
       "faq.q4": "¿Puedo usarla con amigos?",
       "faq.a4": "Sí. Crea o únete a grupos, compara tu progreso y mantén la motivación con rachas e insignias.",
       "faq.q5": "¿Qué pasa con mi privacidad?",
-      "faq.a5": "Tus fotos están seguras y nunca se comparten sin tu permiso. Si tienes dudas, escríbenos a <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> o revisa la <a href=\"politica-de-privacidad.html\">política de privacidad</a>.",
+      "faq.a5": "Tus fotos están seguras y nunca se comparten sin tu permiso. Si tienes dudas, escríbenos a <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> o revisa la <a href=\"politica-de-privacidad.html\">política de privacidad</a>.",
       "cta.title": "Empieza a comer mejor hoy",
       "cta.sub": "Descarga Calor.IA en iOS o Android y registra tu primera comida.",
       "phone.role": "carrusel"
@@ -127,7 +127,7 @@
       "delete.h2request": "Account Deletion Request",
       "delete.p1": "If you want to delete your Calor.IA account and all associated data, follow these steps:",
       "delete.h3steps": "How to delete your account:",
-      "delete.step1": "<strong>Send an email</strong> to <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> with the subject \"Account Deletion Request\"",
+      "delete.step1": "<strong>Send an email</strong> to <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> with the subject \"Account Deletion Request\"",
       "delete.step2": "<strong>Include the following</strong> in your request:",
       "delete.liEmail": "The email address linked to the account",
       "delete.liUser": "Your username (if applicable)",
@@ -186,7 +186,7 @@
       "faq.q4": "Can I use it with friends?",
       "faq.a4": "Yes. Create or join groups, compare progress and stay motivated with streaks and badges.",
       "faq.q5": "What about my privacy?",
-      "faq.a5": "Your photos are secure and are never shared without your consent. Questions? Email us at <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> or read the <a href=\"politica-de-privacidad.html\">privacy policy</a>.",
+      "faq.a5": "Your photos are secure and are never shared without your consent. Questions? Email us at <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> or read the <a href=\"politica-de-privacidad.html\">privacy policy</a>.",
       "cta.title": "Start eating better today",
       "cta.sub": "Download Calor.IA on iOS or Android and log your first meal.",
       "phone.role": "carousel"
@@ -213,7 +213,7 @@
       "delete.h2request": "Pedido de exclusão de conta",
       "delete.p1": "Se quiser excluir sua conta do Calor.IA e todos os dados associados, siga estes passos:",
       "delete.h3steps": "Como excluir sua conta:",
-      "delete.step1": "<strong>Envie um e-mail</strong> para <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> com o assunto \"Pedido de exclusão de conta\"",
+      "delete.step1": "<strong>Envie um e-mail</strong> para <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> com o assunto \"Pedido de exclusão de conta\"",
       "delete.step2": "<strong>Inclua as seguintes informações</strong> no pedido:",
       "delete.liEmail": "O e-mail associado à conta",
       "delete.liUser": "Seu nome de usuário (se houver)",
@@ -272,7 +272,7 @@
       "faq.q4": "Posso usar com amigos?",
       "faq.a4": "Sim. Crie ou entre em grupos, compare o progresso e mantenha a motivação com sequências e medalhas.",
       "faq.q5": "E a minha privacidade?",
-      "faq.a5": "Suas fotos ficam seguras e nunca são compartilhadas sem sua permissão. Dúvidas? Escreva para <a href=\"mailto:caloriaapp@proton.me\">caloriaapp@proton.me</a> ou leia a <a href=\"politica-de-privacidad.html\">política de privacidade</a>.",
+      "faq.a5": "Suas fotos ficam seguras e nunca são compartilhadas sem sua permissão. Dúvidas? Escreva para <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> ou leia a <a href=\"politica-de-privacidad.html\">política de privacidade</a>.",
       "cta.title": "Comece a comer melhor hoje",
       "cta.sub": "Baixe o Calor.IA no iOS ou Android e registre sua primeira refeição.",
       "phone.role": "carrossel"
@@ -376,7 +376,7 @@
 
     var mailCta = document.querySelector("[data-delete-mail]");
     if (mailCta) {
-      mailCta.href = "mailto:caloriaapp@proton.me?subject=" + encodeURIComponent(t(lang, "delete.mailSubject"));
+      mailCta.href = "mailto:usacaloriaapp@proton.me?subject=" + encodeURIComponent(t(lang, "delete.mailSubject"));
     }
 
     var header = document.querySelector(".site-header");
