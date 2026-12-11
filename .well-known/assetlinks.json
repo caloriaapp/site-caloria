@@ -1,11 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.caloriaapp.caloria",
       "sha256_cert_fingerprints": [
-        "a3871a8069fd3366206e35d128273a6f8b51cd18d934d90484c4f69120601152"
+        "A3:87:1A:80:69:FD:33:66:20:6E:35:D1:28:27:3A:6F:8B:51:CD:18:D9:34:D9:04:84:C4:F6:91:20:60:11:52"
       ]
     }
   }
