@@ -13,10 +13,31 @@
   status = 301
 
 [[redirects]]
-  # SPA fallback — static files (including /.well-known/*) are served first
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "/eliminar-cuenta.html."
+  to = "/eliminar-cuenta.html"
+  status = 301
+
+[[redirects]]
+  from = "/eliminar-cuenta"
+  to = "/eliminar-cuenta.html"
+  status = 301
+
+[[redirects]]
+  from = "/delete-account"
+  to = "/eliminar-cuenta.html"
+  status = 301
+
+[[redirects]]
+  from = "/politica-de-privacidad.html."
+  to = "/politica-de-privacidad.html"
+  status = 301
+
+[[redirects]]
+  from = "/terminos-de-uso.html."
+  to = "/terminos-de-uso.html"
+  status = 301
+
+# Unknown addresses get 404.html (Netlify serves it automatically).
 
 [build.environment]
   NODE_VERSION = "18"
