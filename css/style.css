@@ -13,9 +13,6 @@
   --surface-muted: #f1f7f3;
   --warn-bg: #fff3cd;
   --header-bg: rgba(255, 255, 255, 0.82);
-  --screen-bg: linear-gradient(180deg, #f7f9fa 0%, #e6f6ec 100%);
-  --screen-ink: #0d1b12;
-  --screen-chip: rgba(39, 174, 96, 0.14);
   --icon-filter: none;
   --white: #ffffff;
   --font-head: "DM Sans", Arial, Helvetica, sans-serif;
@@ -261,7 +258,7 @@ a {
 .phone {
   width: min(280px, 100%);
   margin: 0 auto;
-  aspect-ratio: 472 / 1024;
+  aspect-ratio: 280 / 585;
   background: #111;
   border: 10px solid #111;
   border-radius: 36px;
@@ -595,85 +592,6 @@ h2,
 h3,
 .brand {
   font-family: var(--font-head);
-}
-
-/* In-phone app screens (used instead of screenshots) */
-.app-screen {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 14px;
-  padding: 44px 22px 28px;
-  background: var(--screen-bg);
-  color: var(--screen-ink);
-  text-align: left;
-}
-
-.app-screen-top {
-  position: absolute;
-  top: 30px;
-  left: 22px;
-  right: 22px;
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  opacity: 0.7;
-}
-
-.phone-slide {
-  position: relative;
-}
-
-.app-screen-icon {
-  width: 64px;
-  height: 64px;
-  display: grid;
-  place-items: center;
-  font-size: 2rem;
-  border-radius: 20px;
-  background: var(--screen-chip);
-}
-
-.app-screen strong {
-  font-family: var(--font-head);
-  font-size: 1.35rem;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-}
-
-.app-screen p {
-  margin: 0;
-  font-size: 0.86rem;
-  line-height: 1.45;
-  opacity: 0.85;
-}
-
-.app-screen-bars {
-  display: grid;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.app-screen-bars i {
-  display: block;
-  height: 10px;
-  border-radius: 999px;
-  background: var(--screen-chip);
-  position: relative;
-  overflow: hidden;
-}
-
-.app-screen-bars i::after {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: var(--w, 60%);
-  border-radius: inherit;
-  background: var(--accent);
 }
 
 /* Store badges before the app is published */

@@ -107,7 +107,15 @@
       "faq.a5": "Tus fotos están seguras y nunca se comparten sin tu permiso. Si tienes dudas, escríbenos a <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> o revisa la <a href=\"politica-de-privacidad.html\">política de privacidad</a>.",
       "cta.title": "Empieza a comer mejor hoy",
       "cta.sub": "Descarga Calor.IA en iOS o Android y registra tu primera comida.",
-      "phone.role": "carrusel"
+      "phone.role": "carrusel",
+      "shot1": "images/app/es-1.webp",
+      "shot1.alt": "Calor.IA escaneando un plato de comida con la cámara",
+      "shot2": "images/app/es-2.webp",
+      "shot2.alt": "Calorías, proteína, carbohidratos y grasas de una comida",
+      "shot3": "images/app/es-3.webp",
+      "shot3.alt": "Resumen del día con las calorías que te quedan",
+      "shot4": "images/app/es-4.webp",
+      "shot4.alt": "Tu progreso: peso, racha y calorías"
     },
     "en": {
       "meta.terms": "Terms of Use - Calor.IA",
@@ -197,7 +205,15 @@
       "faq.a5": "Your photos are secure and are never shared without your consent. Questions? Email us at <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> or read the <a href=\"politica-de-privacidad.html\">privacy policy</a>.",
       "cta.title": "Start eating better today",
       "cta.sub": "Download Calor.IA on iOS or Android and log your first meal.",
-      "phone.role": "carousel"
+      "phone.role": "carousel",
+      "shot1": "images/app/en-1.webp",
+      "shot1.alt": "Calor.IA scanning a meal with the camera",
+      "shot2": "images/app/en-2.webp",
+      "shot2.alt": "Calories, protein, carbs and fat for a meal",
+      "shot3": "images/app/en-3.webp",
+      "shot3.alt": "Your day at a glance with calories remaining",
+      "shot4": "images/app/en-4.webp",
+      "shot4.alt": "Your progress: weight, streak and calories"
     },
     "pt": {
       "meta.terms": "Termos de Uso - Calor.IA",
@@ -287,7 +303,15 @@
       "faq.a5": "Suas fotos ficam seguras e nunca são compartilhadas sem sua permissão. Dúvidas? Escreva para <a href=\"mailto:usacaloriaapp@proton.me\">usacaloriaapp@proton.me</a> ou leia a <a href=\"politica-de-privacidad.html\">política de privacidade</a>.",
       "cta.title": "Comece a comer melhor hoje",
       "cta.sub": "Baixe o Calor.IA no iOS ou Android e registre sua primeira refeição.",
-      "phone.role": "carrossel"
+      "phone.role": "carrossel",
+      "shot1": "images/app/pt-1.webp",
+      "shot1.alt": "Calor.IA escaneando uma refeição com a câmera",
+      "shot2": "images/app/pt-2.webp",
+      "shot2.alt": "Calorias, proteína, carboidratos e gorduras de uma refeição",
+      "shot3": "images/app/pt-3.webp",
+      "shot3.alt": "Resumo do dia com as calorias restantes",
+      "shot4": "images/app/pt-4.webp",
+      "shot4.alt": "Seu progresso: peso, sequência e calorias"
     }
   };
   function normalize(code) {
